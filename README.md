@@ -1,6 +1,91 @@
-# 💫 About Me:
-I am a B.Tech Computer Science graduate and an entry-level Full Stack Developer with hands-on experience in building scalable web and mobile applications. I enjoy working across the backend and frontend using Java, JavaScript, React, Node.js, and REST APIs to deliver clean, reliable solutions. Through real-world projects and professional training, I have gained practical exposure to database design, API integration, and cloud basics. I am a quick learner who thrives in collaborative environments and values writing maintainable, well-tested code. Driven by curiosity and ownership, I am eager to grow under mentorship and contribute meaningfully to impactful software products.
+## 👋 About Me
 
+Hi, I'm **Kaustubh Kumbhar** — a Computer Engineering graduate with a strong interest in **Artificial Intelligence, Machine Learning, and Generative AI**.
+
+I'm passionate about building intelligent systems that can understand, reason, and automate real-world tasks. My current focus is on developing AI-powered applications using **Large Language Models (LLMs)**, **Retrieval-Augmented Generation (RAG)**, **AI Agents**, and modern machine learning frameworks. I enjoy turning research concepts into practical solutions through hands-on projects.
+
+I believe in learning by building, so I'm continuously working on AI projects that strengthen my understanding of machine learning, deep learning, prompt engineering, vector databases, and model deployment.
+
+---
+
+## 🚀 Current Focus
+
+- 🤖 Large Language Models (LLMs)
+- 🧠 Generative AI
+- 🔍 Retrieval-Augmented Generation (RAG)
+- 🤖 AI Agents & Multi-Agent Systems
+- 📚 LangChain & LangGraph
+- 🗃️ Vector Databases
+- 🧩 Prompt Engineering
+- ☁️ AI Model Deployment
+- 📈 Machine Learning & Deep Learning
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+- Python
+- SQL
+- Java (Basics)
+
+### AI / Machine Learning
+- Scikit-learn
+- Pandas
+- NumPy
+- Matplotlib
+- OpenAI API
+- LangChain
+- LangGraph
+- Hugging Face Transformers
+- Sentence Transformers
+
+### Data & Vector Databases
+- ChromaDB
+- FAISS
+- Pinecone (Learning)
+
+### Backend & APIs
+- FastAPI
+- Flask
+- REST APIs
+
+### Databases
+- MySQL
+- MongoDB
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
+- Google Colab
+- Docker (Learning)
+- Postman
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Machine Learning Algorithms
+- Deep Learning with PyTorch
+- AI Agent Architectures
+- Model Fine-Tuning
+- MLOps
+- Kubernetes for AI Deployment
+- Cloud AI Services (AWS/Azure/GCP)
+
+---
+
+## 🎯 Career Objective
+
+My goal is to become an **AI/ML Engineer** who builds production-ready intelligent applications using machine learning and Generative AI. I'm actively expanding my expertise in modern AI technologies while contributing to impactful open-source and personal projects.
+
+---
+
+## 📫 Let's Connect
+
+I'm always interested in collaborating on AI, Machine Learning, and Generative AI projects. Feel free to explore my repositories, share feedback, or connect with me!
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/___kaustubh___3) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/kaustubh-kumbhar-a28a831b2) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kaustubhk3339@gmail.com) 

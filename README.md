@@ -46,9 +46,10 @@ I'm always interested in collaborating on AI, Machine Learning, and Generative A
 
 ## 🌐 Socials:
  ### 🌐 Connect with me
+### 🌐 Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kaustubh-kumbhar-a28a831b2)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/https://leetcode.com/u/DragonEmperorKK/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/DragonEmperorKK/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kaustubhk3339@gmail.com)
 
 # 💻 Tech Stack:
